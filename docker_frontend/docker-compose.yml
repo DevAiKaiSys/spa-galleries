@@ -19,8 +19,6 @@ services:
     env_file:
       - .env
     command: npm run dev
-    stdin_open: true
-    tty: true
     restart: unless-stopped
     networks:
       - gallery_network

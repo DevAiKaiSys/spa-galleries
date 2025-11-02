@@ -48,7 +48,7 @@ export class ImagesService {
         .orderBy('image.id', 'ASC')
         .getMany();
 
-      if (images.length > 0) {
+      if (images.length >= perPage || (images.length === 0 && attempt > 0)) {
         break;
       }
 
