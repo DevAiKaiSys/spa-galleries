@@ -1,8 +1,8 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
-import { ImageItem } from "../data/images";
+import { useEffect, useRef, useState } from "react";
 import { useInView } from "react-intersection-observer";
+import { ImageItem } from "../data/images";
 
 export default function Gallery() {
   const [allImages, setAllImages] = useState<ImageItem[]>([]);
@@ -110,6 +110,8 @@ export default function Gallery() {
         (prev) => {
           // For page 1, replace seenIds completely
           if (pageNum === 1) {
+            console.log(data);
+            console.log(uniqueData);
             return new Set(uniqueData.map((img) => img.id));
           }
           // For other pages, add to existing seenIds

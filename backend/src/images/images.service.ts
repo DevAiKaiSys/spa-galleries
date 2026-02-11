@@ -1,8 +1,8 @@
 import { Injectable } from '@nestjs/common';
-import { InjectRepository } from '@nestjs/typeorm';
-import { Repository, Like } from 'typeorm';
-import { ImageItem } from './entities/image.entity';
 import { ConfigService } from '@nestjs/config';
+import { InjectRepository } from '@nestjs/typeorm';
+import { Repository } from 'typeorm';
+import { ImageItem } from './entities/image.entity';
 
 function getRandomLetter() {
   const charCode = 97 + Math.floor(Math.random() * 26); // a=97 → z=122
